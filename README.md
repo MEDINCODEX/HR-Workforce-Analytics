@@ -1,4 +1,4 @@
-📊 HR Workforce Analytics Dashboard – Power BI
+📊 HR Workforce Analytics Dashboard – Power BI 
 📌 Project Overview
 
 This project consists of building a professional interactive HR dashboard using Power BI to analyze workforce data, employee retention, and turnover trends.
